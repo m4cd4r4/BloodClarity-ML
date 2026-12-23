@@ -91,7 +91,6 @@ See [scripts/ml/README.md](scripts/ml/README.md) for detailed instructions.
 
 ## Related
 
-- **BloodClarity** (Application): [bloodclarity.com](https://bloodclarity.com)
 - **Issues**: [GitHub Issues](https://github.com/m4cd4r4/bloodclarity-ml/issues)
 
 ---
